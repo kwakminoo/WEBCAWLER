@@ -1,0 +1,43 @@
+{
+  "name": "datacrawler",
+  "version": "1.0.0",
+  "description": "범용 데이터 크롤링 도구 - 웹, 이미지, 영상에서 데이터 수집",
+  "main": "dist/cli/index.js",
+  "type": "module",
+  "bin": {
+    "datacrawler": "./dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli/index.ts",
+    "start": "node dist/cli/index.js",
+    "crawl": "npm run build && npm run start"
+  },
+  "keywords": [
+    "crawler",
+    "scraping",
+    "ocr",
+    "speech-recognition",
+    "data-collection"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "fluent-ffmpeg": "^2.1.2",
+    "inquirer": "^9.2.12",
+    "playwright": "^1.40.0",
+    "tesseract.js": "^5.0.4",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/fluent-ffmpeg": "^2.1.24",
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^20.10.5",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
+
